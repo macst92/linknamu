@@ -3,7 +3,7 @@ import type { LinkItem, Profile } from "@/lib/links";
 // 프로필과 링크 목록. 링크를 추가·수정하려면 이 파일만 고치면 된다.
 // id 는 클릭 수를 저장하는 키라서, 한 번 정한 뒤 바꾸면 그 링크의 기존 집계와 끊긴다.
 export const profile: Profile = {
-  name: "팀 구조",
+  name: "킹 구조",
   bio: "건축구조기술사, AI 개발에 관심이 많아요",
   // public/ 아래 이미지 경로 (예: "/avatar.jpg") 또는 http(s) 주소. 비워 두면 이름 첫 글자로 표시한다.
   avatar: "/avatar.jpg",

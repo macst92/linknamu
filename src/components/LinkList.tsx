@@ -9,7 +9,7 @@ export function LinkList({ links }: { links: LinkItem[] }) {
   }
   // 카드는 미리 렌더링된 정적 HTML 로 바로 보이고, 클릭 수만 요청 때 채워진다.
   return (
-    <ul className="grid gap-3">
+    <ul className="grid gap-4">
       {links.map((link) => (
         <li key={link.id}>
           <LinkCard

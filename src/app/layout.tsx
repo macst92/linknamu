@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f2fbf4" },
-    { media: "(prefers-color-scheme: dark)", color: "#0d1a12" },
+    { media: "(prefers-color-scheme: light)", color: "#fdf8f1" },
+    { media: "(prefers-color-scheme: dark)", color: "#1b1512" },
   ],
 };
 
@@ -19,7 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko" className="antialiased">
       <body className="font-sans">
-        <main className="mx-auto max-w-[520px] px-4 pt-[clamp(24px,6vw,64px)] pb-10">{children}</main>
+        <main className="mx-auto max-w-[460px] px-[clamp(24px,7vw,32px)] pt-[clamp(56px,13vw,96px)] pb-12">{children}</main>
       </body>
     </html>
   );

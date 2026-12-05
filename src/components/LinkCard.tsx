@@ -9,12 +9,12 @@ export function LinkCard({ link, count }: { link: LinkItem; count?: ReactNode })
     <a
       href={`/go/${link.id}`}
       rel="noopener"
-      className="group flex min-h-15 items-center gap-3.5 rounded-2xl border border-line bg-card px-[18px] py-3.5 font-semibold transition duration-250 ease-out hover:-translate-y-0.5 hover:border-leaf hover:shadow-[0_12px_28px_-14px_rgb(21_128_61/0.5)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-leaf motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+      className="group flex min-h-16 items-center gap-4 rounded-[22px] border border-glass-edge bg-card px-5 py-4 font-semibold shadow-[inset_0_1px_0_rgb(255_255_255/0.5),0_8px_24px_-14px_rgb(120_60_30/0.22)] backdrop-blur-xl backdrop-saturate-150 transition duration-300 ease-out hover:-translate-y-px hover:bg-card-hover hover:shadow-[inset_0_1px_0_rgb(255_255_255/0.6),0_14px_30px_-16px_rgb(120_60_30/0.3)] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-leaf motion-reduce:transition-none motion-reduce:hover:translate-y-0"
     >
       <LinkIcon name={link.icon} className="size-[22px] shrink-0 text-leaf" />
       <span className="flex-1 [overflow-wrap:anywhere]">{link.title}</span>
       {count}
-      <span aria-hidden="true" className="text-muted transition-transform group-hover:translate-x-[3px] motion-reduce:transition-none">
+      <span aria-hidden="true" className="text-muted transition-transform duration-300 group-hover:translate-x-0.5 motion-reduce:transition-none">
         →
       </span>
     </a>

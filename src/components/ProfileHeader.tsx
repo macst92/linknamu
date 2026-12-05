@@ -23,9 +23,9 @@ export function ProfileHeader({ profile }: { profile: Profile }) {
           </span>
         )}
       </div>
-      <h1 className="text-[17px] font-bold text-muted">{profile.name}</h1>
+      <h1 className="text-[22px] font-bold text-muted">{profile.name}</h1>
       {profile.bio && (
-        <p className="mt-1.5 text-[clamp(24px,6.4vw,30px)] leading-tight font-bold tracking-tight text-balance">
+        <p className="mt-1.5 text-[clamp(19px,5.3vw,25px)] leading-tight font-bold tracking-tight text-balance">
           {profile.bio}
         </p>
       )}

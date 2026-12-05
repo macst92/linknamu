@@ -11,6 +11,6 @@ export const profile: Profile = {
 
 export const links: LinkItem[] = [
   { id: "github", title: "GitHub", url: "https://github.com/macst92", icon: "github" },
-  { id: "blog", title: "블로그", url: "https://m.blog.naver.com/macst92", icon: "blog" },
+  { id: "blog", title: "블로그", url: "https://blog.naver.com/macst92", icon: "blog" },
   { id: "email", title: "이메일", url: "mailto:macst92@naver.com", icon: "email" },
 ];

@@ -10,7 +10,8 @@ export const profile: Profile = {
 };
 
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://github.com/claudecode-gilbut", icon: "github" },
-  { id: "linkedin", title: "LinkedIn", url: "https://linkedin.com/in/claudecode-gilbut", icon: "linkedin" },
-  { id: "blog", title: "기술 블로그", url: "https://example.com/blog", icon: "blog" },
+  { id: "github", title: "GitHub", url: "https://github.com/macst92", icon: "github" },
+  // TODO: 블로그 주소가 정해지면 바꾼다
+  { id: "blog", title: "블로그", url: "https://example.com/blog", icon: "blog" },
+  { id: "email", title: "이메일", url: "mailto:macst92@naver.com", icon: "email" },
 ];

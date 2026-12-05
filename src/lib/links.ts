@@ -1,4 +1,4 @@
-export type IconName = "github" | "linkedin" | "instagram" | "blog" | "link";
+export type IconName = "github" | "linkedin" | "instagram" | "blog" | "email" | "link";
 
 export interface Profile {
   name: string;
@@ -14,6 +14,8 @@ export interface LinkItem {
 }
 
 const ID_PATTERN = /^[a-z0-9-]+$/;
+// mailto: 는 이메일 링크용. /go/[id] 가 302 로 보내면 브라우저가 메일 앱을 연다.
+const ALLOWED_PROTOCOLS = new Set(["http:", "https:", "mailto:"]);
 
 /** 링크 목록이 올바른지 검사한다. 잘못된 항목이 있으면 무엇이 문제인지 담아 throw 한다. */
 export function validateLinks(items: LinkItem[]): LinkItem[] {
@@ -31,8 +33,8 @@ export function validateLinks(items: LinkItem[]): LinkItem[] {
     } catch {
       throw new Error(`links[${i}].url 이 올바른 주소가 아닙니다`);
     }
-    if (url.protocol !== "http:" && url.protocol !== "https:") {
-      throw new Error(`links[${i}].url 은 http 또는 https 여야 합니다`);
+    if (!ALLOWED_PROTOCOLS.has(url.protocol)) {
+      throw new Error(`links[${i}].url 은 http, https 또는 mailto 여야 합니다`);
     }
   });
   return items;

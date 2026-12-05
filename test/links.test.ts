@@ -7,9 +7,13 @@ describe("validateLinks", () => {
     expect(() => validateLinks(links)).not.toThrow();
   });
 
-  it("http/https 가 아닌 주소를 거부한다", () => {
+  it("http/https/mailto 가 아닌 주소를 거부한다", () => {
     const bad: LinkItem[] = [{ id: "x", title: "x", url: "javascript:alert(1)" }];
-    expect(() => validateLinks(bad)).toThrow(/http 또는 https/);
+    expect(() => validateLinks(bad)).toThrow(/http, https 또는 mailto/);
+  });
+
+  it("mailto 주소를 허용한다", () => {
+    expect(() => validateLinks([{ id: "mail", title: "메일", url: "mailto:a@example.com" }])).not.toThrow();
   });
 
   it("id 규칙과 중복을 검사한다", () => {

@@ -6,7 +6,7 @@ export const profile: Profile = {
   name: "김클로",
   bio: "세계 최강 바이브 코딩",
   // public/ 아래 이미지 경로 (예: "/avatar.jpg"). 비워 두면 이름 첫 글자로 표시한다.
-  avatar: "",
+  avatar: "/avatar.jpg",
 };
 
 export const links: LinkItem[] = [

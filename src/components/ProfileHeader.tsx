@@ -13,6 +13,8 @@ export function ProfileHeader({ profile }: { profile: Profile }) {
             width={260}
             height={260}
             priority
+            // 외부 주소(예: placehold.co 의 SVG)는 최적화 서버를 거치지 않고 그대로 불러온다.
+            unoptimized={/^https?:\/\//.test(profile.avatar)}
             className="size-full object-cover"
           />
         ) : (
@@ -21,7 +23,7 @@ export function ProfileHeader({ profile }: { profile: Profile }) {
           </span>
         )}
       </div>
-      <h1 className="text-[17px] font-semibold text-muted">{profile.name}</h1>
+      <h1 className="text-[17px] font-bold text-muted">{profile.name}</h1>
       {profile.bio && (
         <p className="mt-1.5 text-[clamp(24px,6.4vw,30px)] leading-tight font-bold tracking-tight text-balance">
           {profile.bio}

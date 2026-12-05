@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* 링크나무 색: 나무를 닮은 초록. 다크 모드는 시스템 설정을 따른다. */
+@theme {
+  --color-leaf: light-dark(#15803d, #4ade80);
+  --color-on-leaf: light-dark(#ffffff, #0d1a12);
+  --color-ink: light-dark(#14231a, #e8f3ec);
+  --color-muted: light-dark(#55695c, #9db5a5);
+  --color-card: light-dark(rgb(255 255 255 / 0.78), rgb(22 42 30 / 0.72));
+  --color-sheet: light-dark(rgb(255 255 255 / 0.7), rgb(18 36 25 / 0.7));
+  --color-line: light-dark(rgb(20 35 26 / 0.09), rgb(232 243 236 / 0.1));
+  --color-ground-from: light-dark(#f2fbf4, #0d1a12);
+  --color-ground-to: light-dark(#d9f2e1, #132a1c);
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Noto Sans KR", sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  min-height: 100dvh;
+  color: var(--color-ink);
+  background: linear-gradient(170deg, var(--color-ground-from), var(--color-ground-to)) fixed;
+  word-break: keep-all;
+  overflow-x: clip;
+}
